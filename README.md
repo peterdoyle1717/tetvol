@@ -12,7 +12,7 @@ From `lean/`, run `lake update` if you need to regenerate the dependency manifes
 
 ## Background
 
-The filling volume comes from Taut fillings [1]. The tube theorem and the definition of sweepgirth come from Phyllohedra [2]. The finite enumeration uses seed lists generated with buckygen [3].
+The filling volume comes from Taut fillings [1]. The tube theorem and the definition of sweepgirth come from Phyllohedra [2]. The prime census was generated with primegen [3], which uses buckygen [4].
 
 Thanks to the Lean and Mathlib contributors, to Claude, GPT, DeepSeek, and GLM for contributions to the research, and to Anthropic and OpenAI for supporting the research program.
 
@@ -20,5 +20,6 @@ Thanks to the Lean and Mathlib contributors, to Claude, GPT, DeepSeek, and GLM f
 
 1. Peter G. Doyle. *Taut fillings*, v1.0.2. Zenodo. DOI [10.5281/zenodo.25246594](https://doi.org/10.5281/zenodo.25246594)
 2. Peter G. Doyle. *Phyllohedra*, v0.1.1. Zenodo. DOI [10.5281/zenodo.25401498](https://doi.org/10.5281/zenodo.25401498)
-3. Gunnar Brinkmann, Jan Goedgebeur, and Brendan D. McKay. *The generation of fullerenes*. J. Chem. Inf. Model. 52 (2012), 2910–2918. DOI [10.1021/ci3003107](https://doi.org/10.1021/ci3003107)
-4. The mathlib Community. *The Lean mathematical library*. CPP 2020. DOI [10.1145/3372885.3373824](https://doi.org/10.1145/3372885.3373824)
+3. Peter G. Doyle. *primegen*, v0.1.0. Zenodo. DOI [10.5281/zenodo.25432755](https://doi.org/10.5281/zenodo.25432755)
+4. Gunnar Brinkmann, Jan Goedgebeur, and Brendan D. McKay. *The generation of fullerenes*. J. Chem. Inf. Model. 52 (2012), 2910–2918. DOI [10.1021/ci3003107](https://doi.org/10.1021/ci3003107)
+5. The mathlib Community. *The Lean mathematical library*. CPP 2020. DOI [10.1145/3372885.3373824](https://doi.org/10.1145/3372885.3373824)
