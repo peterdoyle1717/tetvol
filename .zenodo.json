@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "0.1.0",
+  "title": "Tetvol",
+  "creators": [
+    {
+      "name": "Doyle, Peter G.",
+      "orcid": "0000-0002-1279-6523"
+    }
+  ],
+  "description": "<p>The tetrahedral volume of a triangulated sphere is the least number of oriented tetrahedra, counted with multiplicity, in an integer 3-chain on its vertices whose boundary is the sphere. A 6-net is a triangulated sphere whose vertices all have degree at most six. For 6-nets of sweepgirth at most six, we determine the tetrahedral volume by a finite census and rules for capped tubes, and characterize when coning from a vertex of maximum degree is optimal. The Lean theorems assume that the supplied census of 6-nets of minimum degree five is complete from 12 through 34 vertices. The finite certificate checks use Lean's native_decide.</p>",
+  "keywords": ["Lean 4", "formalization", "tetrahedral volume", "triangulated spheres", "6-nets"],
+  "references": [
+    "Peter G. Doyle. Taut fillings, v1.0.2. Zenodo. DOI 10.5281/zenodo.25246594.",
+    "Peter G. Doyle. Phyllohedra, v0.1.1. Zenodo. DOI 10.5281/zenodo.25401498.",
+    "Gunnar Brinkmann, Jan Goedgebeur, and Brendan D. McKay. The generation of fullerenes. J. Chem. Inf. Model. 52 (2012), 2910–2918. DOI 10.1021/ci3003107.",
+    "The mathlib Community. The Lean mathematical library. CPP 2020. DOI 10.1145/3372885.3373824."
+  ]
+}
